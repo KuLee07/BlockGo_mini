@@ -6,19 +6,19 @@
 
 此版本由原本13路改為9路
 
-13路版本->
+13路版本 -> https://github.com/KuLee07/BlockGo_V1
 
 ## 規則
 
 1. 開局雙方必先取得(佔滿)星位
-   
-2. 必須下滿18手(各自9手)
+
+2. 必須下滿「10」手(各自5手) <==> 13路為18手，各自9手
 
 3. 黑子讓白子4分
 
 4. 落子時必須連著氣
 
-5. 使用俄羅斯方塊棋型(7種；每種須落四顆子)+2個點(落單顆子；有2手使用機會)，一共9手；使用時可自由選轉棋型
+5. 使用俄羅斯方塊棋型(7種；每種須落四顆子)，可自由選定其中5手下棋；使用時可自由選轉棋型 <==> 13路為7種棋型+2顆單一落子，各自9手
 
 ## 運行
 
@@ -36,27 +36,25 @@
 
 1. 執行後的遊戲畫面如下
 
-<img width="981" height="648" alt="image" src="https://github.com/user-attachments/assets/e216c3fc-b94a-4e33-8edb-71b8637666be" />
+<img width="891" height="493" alt="image" src="https://github.com/user-attachments/assets/d1b2031c-c427-42f1-a0d4-c0c9be004143" />
 
 ================================================================
 
 2. 右下角可以選擇要進行MCTS互相對戰，或是選擇玩家對上MCTS，選擇完直接按下GO開始遊戲
 
-<img width="420" height="195" alt="image" src="https://github.com/user-attachments/assets/4d59ef4d-1392-42ff-b864-67ca48555ec9" />
+<img width="890" height="495" alt="image" src="https://github.com/user-attachments/assets/d517f23d-6153-4c0b-83d8-79861c1da30d" />
 
-<img width="395" height="192" alt="image" src="https://github.com/user-attachments/assets/4d6c5bef-f5e1-4d09-99f9-352fc6160142" />
+<img width="889" height="492" alt="image" src="https://github.com/user-attachments/assets/e6080f5f-5874-45eb-89f5-759f2537aee8" />
 
 ================================================================
 
-3. MCTS互相對戰下，要修改MCTS次數，請從程式內部更改，於Form1.cs檔案內部，如圖所示，紅圈圈起處可以進行數值更改
-
-<img width="840" height="777" alt="image" src="https://github.com/user-attachments/assets/103077ff-d590-4f72-b10f-f818abf1137d" />
+3. MCTS互相對戰下，要修改MCTS次數，請從程式內部更改(於Form1.cs檔案內部)
 
 ================================================================
 
 4. 最後等待兩者互相對弈結束即可
 
-<img width="977" height="647" alt="image" src="https://github.com/user-attachments/assets/b8cc8805-a70f-48db-b5eb-464b58812017" />
+<img width="893" height="495" alt="image" src="https://github.com/user-attachments/assets/21e03ee8-0411-4c8f-83bc-002164d8fe0b" />
 
 ================================================================
 
@@ -64,7 +62,7 @@
 
 1. 選擇「玩家 VS MCTS」後，請記得也需要填入MCTS次數，且次數不得低於10或是高於10000，按下GO會跳出視窗，詢問玩家是否要先手還是後手
 
-<img width="977" height="644" alt="image" src="https://github.com/user-attachments/assets/2f937039-68b1-4af5-9f9f-9043e6fe2beb" />
+<img width="891" height="493" alt="image" src="https://github.com/user-attachments/assets/7597d885-c80d-451d-a327-a74462562fb8" />
 
 ================================================================
 
@@ -72,8 +70,6 @@
 
 *目前尚未完成棋型與實際玩家落子棋型判定，請玩家自行選擇正確落子棋型，棋型請參照程式右上角提供之棋譜進行落子，棋型可自由選擇，如同俄羅斯方塊
 
-<img width="976" height="646" alt="image" src="https://github.com/user-attachments/assets/8146b8fd-2da8-4177-be6a-ccc18ffae669" />
+<img width="890" height="491" alt="image" src="https://github.com/user-attachments/assets/3113edfd-cd03-4479-9022-57888c6c43b7" />
 
 ================================================================
-
-## 目前系統尚未完善，敬請見諒
